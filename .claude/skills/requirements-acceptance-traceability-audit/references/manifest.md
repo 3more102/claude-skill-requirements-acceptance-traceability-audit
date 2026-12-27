@@ -1,0 +1,18 @@
+# requirements-acceptance-traceability-v1
+
+One UTF-8 JSON object with exactly schema (above string), requirements, criteria, evidence and links arrays. Requirement inventory must be nonempty; other inventories may be empty.
+
+* Each requirement: id (unique), required (JSON boolean).
+* Each criterion: id (unique), requirement_id (declared parent requirement), required (JSON boolean).
+* Each evidence record: id (unique), availability ("available", "missing", or "unassessed"). Availability is a declaration, not file access.
+* Each link: criterion_id, evidence_id, review ("accepted", "rejected", or "unassessed"). Accepted means the caller reviewed the relationship and considered the evidence a valid reference for that criterion, **not that the criterion passed**. Rejected means the mapping was not accepted, not necessarily a failed test result. The pair should be unique; every duplicate pair is a finding and all those links are excluded from coverage, even if their declared states agree.
+
+IDs are case-sensitive exact trimmed printable strings 1–200 characters. IDs are unique within their respective typed inventories; cross-type reuse is allowed. Do not provide actual evidence locations, content, credentials, private data or unnormalized free-text judgments. The helper does not read evidence, evaluate tests, infer requirement completeness, determine applicability, or claim compliance or system acceptance.
+
+Each required requirement must have at least one uniquely identifiable required criterion with an unambiguous parent. A required criterion remains required even if its parent is optional. Every criterion, evidence or requirement reference must resolve uniquely regardless of optional status. Duplicate inventory IDs, dangling references, ambiguous references and accepted links to unavailable/unassessed evidence are findings. Invalid or ambiguous mappings are not counted in coverage.
+
+Criterion states: traceable = at least one unique accepted link to available evidence; unassessed = no such accepted mapping, but at least one unique non-rejected link with available or unassessed evidence; missing = unambiguous criterion parent but neither accepted nor pending mapping; ambiguous = duplicate criterion ID or missing/ambiguous parent. A pending link with missing evidence is missing, not pending. A rejected link does not supply coverage. Accepted links with unavailable/unassessed evidence are inconsistencies and never count as accepted available. Pending links do not invalidate another accepted mapping. Required missing state is a finding; required unassessed state is REVIEW unless findings also exist. Optional missing/unassessed states are shown separately and do not expand required coverage.
+
+PASS/0 means every declared required criterion is traceable, every required requirement has required criteria, and no mapping/inventory findings. FAIL/1 means findings. INVALID/2 means malformed or unreadable input. REVIEW/3 means no required criteria or pending required coverage and no findings. This is not acceptance approval or a system pass. A traceability PASS cannot establish whether any evidence is true, relevant in reality, sufficient for safety or compliance, or whether the inventory omits requirements.
+
+All indices are 1-based record positions; no record IDs or evidence values echoed. Complete counts and at most 100 findings, at most 10 accepted link indices per criterion, with exact accepted-link counts. Bounds: 2,000,000 input bytes, 20,000 records per requirement/criterion/evidence inventory and 50,000 links. Regular selected local file only, no leaf symlink, no adversarial concurrent snapshot guarantee. Duplicate JSON keys and nonfinite constants invalid. No writes, file-following or network.

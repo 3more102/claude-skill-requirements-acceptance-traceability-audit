@@ -1,0 +1,10 @@
+973a305fa134e7791a51aa58391ef01ae7f9a55411692deac1de45e9422ab575  ./.claude/skills/requirements-acceptance-traceability-audit/SKILL.md
+b7ecb54519d068130105e4a7dea557954a20f658de0800900408b9856204b87a  ./.claude/skills/requirements-acceptance-traceability-audit/references/manifest.md
+d44ca3198c451ff02dd3f6383bfa932e3e5051f0123115f4af92086b54f878c8  ./.claude/skills/requirements-acceptance-traceability-audit/scripts/audit.py
+097545bb92ccdfb6de9f78381594ae36f8a45695dcfe9bba88c3193bb467e31c  ./README.md
+8bd3bbb614ffe184535322fd0fb3a647f79b3fc3f065a52596b7e53b8cc7dbbc  ./evidence/clean-report.json
+44b814d877c28109b7371960c5ad9275ede2442aadc0af484f195e61015fa6ba  ./evidence/conflicts-report.json
+acc0ab529e25ca665fe01217bd4ca291e565d3e3a36488c0e81d31a6c977ff07  ./evidence/native-cli-tests.txt
+d97c0d5e6c9fd93a865af11479f7094e12a2723dcdde098073a27921136d35c5  ./examples/clean.json
+cae28fe5f746419aea6e2a15919b3cca15266b66093645d3c524f8c75d94fc37  ./examples/conflicts.json
+1e40a609cb35c0710d0348c3a2882077d94cb9b454682685f0051eac88d474f3  ./tests/test_audit.py

@@ -1,0 +1,50 @@
+test_accepted_missing_evidence (test_audit.CLI.test_accepted_missing_evidence) ... ok
+test_accepted_plus_pending (test_audit.CLI.test_accepted_plus_pending) ... ok
+test_accepted_plus_rejected (test_audit.CLI.test_accepted_plus_rejected) ... ok
+test_accepted_unassessed_evidence (test_audit.CLI.test_accepted_unassessed_evidence) ... ok
+test_ambiguous_requirement (test_audit.CLI.test_ambiguous_requirement) ... ok
+test_bad_availability (test_audit.CLI.test_bad_availability) ... ok
+test_bad_review (test_audit.CLI.test_bad_review) ... ok
+test_bool_exact (test_audit.CLI.test_bool_exact) ... ok
+test_case_sensitive_ids (test_audit.CLI.test_case_sensitive_ids) ... ok
+test_clean_fixture (test_audit.CLI.test_clean_fixture) ... ok
+test_conflicts_fixture (test_audit.CLI.test_conflicts_fixture) ... ok
+test_directory (test_audit.CLI.test_directory) ... ok
+test_duplicate_conflicting_review_excluded (test_audit.CLI.test_duplicate_conflicting_review_excluded) ... ok
+test_duplicate_criterion_excluded (test_audit.CLI.test_duplicate_criterion_excluded) ... ok
+test_duplicate_evidence_excluded (test_audit.CLI.test_duplicate_evidence_excluded) ... ok
+test_duplicate_identical_link_excluded (test_audit.CLI.test_duplicate_identical_link_excluded) ... ok
+test_duplicate_json_keys (test_audit.CLI.test_duplicate_json_keys) ... ok
+test_empty_required_criteria (test_audit.CLI.test_empty_required_criteria) ... ok
+test_empty_requirements_invalid (test_audit.CLI.test_empty_requirements_invalid) ... ok
+test_evidence_path_field_rejected (test_audit.CLI.test_evidence_path_field_rejected) ... ok
+test_findings_truncation (test_audit.CLI.test_findings_truncation) ... ok
+test_invalid_utf8 (test_audit.CLI.test_invalid_utf8) ... ok
+test_missing_file (test_audit.CLI.test_missing_file) ... ok
+test_missing_required_mapping (test_audit.CLI.test_missing_required_mapping) ... ok
+test_multiple_accepted_count_and_positional_witness_bound (test_audit.CLI.test_multiple_accepted_count_and_positional_witness_bound) ... ok
+test_no_required_criteria_review (test_audit.CLI.test_no_required_criteria_review) ... ok
+test_nonfinite_json (test_audit.CLI.test_nonfinite_json) ... ok
+test_optional_criteria_cannot_satisfy_required_requirement (test_audit.CLI.test_optional_criteria_cannot_satisfy_required_requirement) ... ok
+test_optional_missing_does_not_expand_required (test_audit.CLI.test_optional_missing_does_not_expand_required) ... ok
+test_optional_unknown_reference_still_invalid_mapping (test_audit.CLI.test_optional_unknown_reference_still_invalid_mapping) ... ok
+test_orphan_criterion (test_audit.CLI.test_orphan_criterion) ... ok
+test_pending_missing_evidence_is_missing (test_audit.CLI.test_pending_missing_evidence_is_missing) ... ok
+test_rejected_mapping_missing (test_audit.CLI.test_rejected_mapping_missing) ... ok
+test_repeat (test_audit.CLI.test_repeat) ... ok
+test_required_pending_available (test_audit.CLI.test_required_pending_available) ... ok
+test_required_pending_unassessed_evidence (test_audit.CLI.test_required_pending_unassessed_evidence) ... ok
+test_required_under_optional_parent (test_audit.CLI.test_required_under_optional_parent) ... ok
+test_same_id_different_types_valid (test_audit.CLI.test_same_id_different_types_valid) ... ok
+test_seeded_independent_mapping_oracle (test_audit.CLI.test_seeded_independent_mapping_oracle) ... ok
+test_single_mapping (test_audit.CLI.test_single_mapping) ... ok
+test_symlink (test_audit.CLI.test_symlink) ... ok
+test_too_large (test_audit.CLI.test_too_large) ... ok
+test_unknown_criterion_link (test_audit.CLI.test_unknown_criterion_link) ... ok
+test_unknown_evidence_link (test_audit.CLI.test_unknown_evidence_link) ... ok
+test_untrimmed_id (test_audit.CLI.test_untrimmed_id) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 2.248s
+
+OK

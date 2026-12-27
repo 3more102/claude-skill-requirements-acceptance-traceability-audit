@@ -1,0 +1,126 @@
+{
+  "criteria": [
+    {
+      "accepted_available_links": 0,
+      "accepted_link_indices": [],
+      "criterion_index": 1,
+      "pending_links": 0,
+      "required": true,
+      "state": "missing"
+    },
+    {
+      "accepted_available_links": 0,
+      "accepted_link_indices": [],
+      "criterion_index": 2,
+      "pending_links": 0,
+      "required": true,
+      "state": "missing"
+    },
+    {
+      "accepted_available_links": 0,
+      "accepted_link_indices": [],
+      "criterion_index": 3,
+      "pending_links": 0,
+      "required": true,
+      "state": "ambiguous"
+    },
+    {
+      "accepted_available_links": 0,
+      "accepted_link_indices": [],
+      "criterion_index": 4,
+      "pending_links": 0,
+      "required": true,
+      "state": "ambiguous"
+    }
+  ],
+  "criterion_records": 4,
+  "evidence_records": 4,
+  "findings": [
+    {
+      "code": "duplicate_requirement_id",
+      "first_index": 3,
+      "record_index": 4
+    },
+    {
+      "code": "duplicate_evidence_id",
+      "first_index": 3,
+      "record_index": 4
+    },
+    {
+      "code": "duplicate_link",
+      "first_index": 1,
+      "record_index": 2
+    },
+    {
+      "code": "ambiguous_requirement",
+      "criterion_index": 3
+    },
+    {
+      "code": "unknown_requirement",
+      "criterion_index": 4
+    },
+    {
+      "code": "required_requirement_without_required_criterion",
+      "requirement_index": 2
+    },
+    {
+      "code": "accepted_link_without_available_evidence",
+      "criterion_index": 1,
+      "evidence_index": 2,
+      "link_index": 3
+    },
+    {
+      "code": "ambiguous_evidence",
+      "link_index": 4
+    },
+    {
+      "code": "unknown_evidence",
+      "link_index": 5
+    },
+    {
+      "code": "unknown_criterion",
+      "link_index": 6
+    },
+    {
+      "code": "required_criterion_without_accepted_mapping",
+      "criterion_index": 1
+    },
+    {
+      "code": "required_criterion_without_accepted_mapping",
+      "criterion_index": 2
+    }
+  ],
+  "findings_by_code": {
+    "accepted_link_without_available_evidence": 1,
+    "ambiguous_evidence": 1,
+    "ambiguous_requirement": 1,
+    "duplicate_evidence_id": 1,
+    "duplicate_link": 1,
+    "duplicate_requirement_id": 1,
+    "required_criterion_without_accepted_mapping": 2,
+    "required_requirement_without_required_criterion": 1,
+    "unknown_criterion": 1,
+    "unknown_evidence": 1,
+    "unknown_requirement": 1
+  },
+  "findings_total": 12,
+  "findings_truncated": false,
+  "link_records": 6,
+  "optional_criterion_states": {
+    "ambiguous": 0,
+    "missing": 0,
+    "traceable": 0,
+    "unassessed": 0
+  },
+  "required_criterion_states": {
+    "ambiguous": 2,
+    "missing": 2,
+    "traceable": 0,
+    "unassessed": 0
+  },
+  "requirement_records": 4,
+  "resolved_unique_links": 1,
+  "review_reasons": [],
+  "scope": "declared evidence mapping only; not acceptance or system pass",
+  "status": "FAIL"
+}

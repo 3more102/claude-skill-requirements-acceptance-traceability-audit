@@ -1,0 +1,57 @@
+{
+  "schema": "requirements-acceptance-traceability-v1",
+  "requirements": [
+    {
+      "id": "R1",
+      "required": true
+    },
+    {
+      "id": "R2",
+      "required": false
+    }
+  ],
+  "criteria": [
+    {
+      "id": "C1",
+      "requirement_id": "R1",
+      "required": true
+    },
+    {
+      "id": "C2",
+      "requirement_id": "R1",
+      "required": true
+    },
+    {
+      "id": "C3",
+      "requirement_id": "R2",
+      "required": false
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "availability": "available"
+    },
+    {
+      "id": "E2",
+      "availability": "available"
+    }
+  ],
+  "links": [
+    {
+      "criterion_id": "C1",
+      "evidence_id": "E1",
+      "review": "accepted"
+    },
+    {
+      "criterion_id": "C2",
+      "evidence_id": "E2",
+      "review": "accepted"
+    },
+    {
+      "criterion_id": "C1",
+      "evidence_id": "E2",
+      "review": "unassessed"
+    }
+  ]
+}
